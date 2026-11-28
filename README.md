@@ -18,7 +18,7 @@ Built as a lightweight, zero-dependency static site to showcase my background in
 ├── index.html                        # Main portfolio page (HTML, CSS, JS)
 ├── CNAME                             # Custom domain configuration (vighneshsadvilkar.com)
 ├── assets/
-│   └── Vighnesh_Sadvilkar_CV.pdf     # Downloadable CV
+│   └── Vighnesh_Sadvilkar_General_Professional_CV_2026.pdf  # Downloadable CV
 ├── cv/
 │   └── index.html                    # Redirect for /cv
 ├── github/
