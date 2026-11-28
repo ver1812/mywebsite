@@ -44,7 +44,7 @@ Pushes to the `main` branch are automatically published via **GitHub Pages** to 
 ## Contact
 
 - **Website:** [vighneshsadvilkar.com](https://vighneshsadvilkar.com)
-- **Email:** [hello@vsadvilkar.com](mailto:hello@vsadvilkar.com)
+- **Email:** [vasadvilkar@gmail.com](mailto:vasadvilkar@gmail.com) / [vighneshsadvilkar3@gmail.com](mailto:vighneshsadvilkar3@gmail.com)
 - **GitHub:** [github.com/ver1812](https://github.com/ver1812)
 - **LinkedIn:** [linkedin.com/in/vighnesh-sadvilkar](https://linkedin.com/in/vighnesh-sadvilkar)
 
