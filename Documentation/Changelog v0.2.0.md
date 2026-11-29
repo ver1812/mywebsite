@@ -38,7 +38,7 @@ Summary of all updates made to `vighneshsadvilkar.com` between `v0.1.0` and `v0.
 - Rewrote the **Profile** section in `index.html` to give balanced emphasis to **Cybersecurity**, **Software Engineering**, and **Machine Learning**.
 - Created the `Documentation/` directory and added `Documentation/Changelog v0.2.0.md`.
 - **Issue:** [#7 — Rewrite profile section and add v0.2.0 changelog](https://github.com/ver1812/mywebsite/issues/7) (Closed on merge)
-- **Pull Request:** Pending PR link
+- **Pull Request:** [#8 — feat: rewrite profile section and add v0.2.0 changelog](https://github.com/ver1812/mywebsite/pull/8) (Merged into `main`)
 
 ---
 
@@ -52,4 +52,5 @@ Summary of all updates made to `vighneshsadvilkar.com` between `v0.1.0` and `v0.
 | PR | [#4](https://github.com/ver1812/mywebsite/pull/4) | chore: update contact email addresses | Merged |
 | Issue | [#5](https://github.com/ver1812/mywebsite/issues/5) | Update portfolio content and CV link for 2026 CV | Closed |
 | PR | [#6](https://github.com/ver1812/mywebsite/pull/6) | feat: update portfolio content and CV link for 2026 CV | Merged |
-| Issue | [#7](https://github.com/ver1812/mywebsite/issues/7) | Rewrite profile section and add v0.2.0 changelog | Closed on merge |
+| Issue | [#7](https://github.com/ver1812/mywebsite/issues/7) | Rewrite profile section and add v0.2.0 changelog | Closed |
+| PR | [#8](https://github.com/ver1812/mywebsite/pull/8) | feat: rewrite profile section and add v0.2.0 changelog | Merged |
